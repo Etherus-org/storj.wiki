@@ -1,1 +1,1 @@
-Welcome to the storj wiki!
+Welcome to the Oasis wiki!
