@@ -9,10 +9,10 @@
          * [Ручная установка](#windows-%D0%A0%D1%83%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)
          * [Автоматический установщик](#windows-%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%89%D0%B8%D0%BA) (**рекомендуется**)
 ## Дистрибутивы
- * **Linux 64bit:** [oasis-webdav-gateway-lin-64bit.tar.gz](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasis-webdav-gateway-20201203-lin-64bit.tar.gz)
- * **MacOS 64bit:** [oasis-webdav-gateway-mac-64bit.tar.gz](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasis-webdav-gateway-20201203-mac-64bit.tar.gz)
- * **Windows 64bit:** [oasis-webdav-gateway-win-64bit.zip](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasis-webdav-gateway-20201203-win-64bit.zip)
- * **Windows 64bit установщик:** [oasisddb-webdav-client-installer-win-64bit.exe](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasisddb-webdav-client-installer-20201204-win-64bit.exe) (**рекомендуется**)
+ * **Linux 64bit:** [oasis-webdav-gateway-lin-64bit.tar.gz](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasis-webdav-gateway-20201203-lin-64bit.tar.gz)
+ * **MacOS 64bit:** [oasis-webdav-gateway-mac-64bit.tar.gz](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasis-webdav-gateway-20201203-mac-64bit.tar.gz)
+ * **Windows 64bit:** [oasis-webdav-gateway-win-64bit.zip](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasis-webdav-gateway-20201203-win-64bit.zip)
+ * **Windows 64bit установщик:** [oasisddb-webdav-client-installer-win-64bit.exe](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasisddb-webdav-client-installer-20201204-win-64bit.exe) (**рекомендуется**)
 ## Linux. Ручная установка
 > Раздел находится в разработке
 ## MacOS. Ручная установка
