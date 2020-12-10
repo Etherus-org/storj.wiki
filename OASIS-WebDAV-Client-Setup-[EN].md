@@ -9,10 +9,10 @@
          * [Manual installation](#windows-manual-installation)
          * [Automatic installer](#windows-automatic-installer-recommended) (**recommended**)
 ## Distributions
- * **Linux 64bit:** [oasis-webdav-gateway-lin-64bit.tar.gz](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasis-webdav-gateway-20201203-lin-64bit.tar.gz)
- * **MacOS 64bit:** [oasis-webdav-gateway-mac-64bit.tar.gz](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasis-webdav-gateway-20201203-mac-64bit.tar.gz)
- * **Windows 64bit:** [oasis-webdav-gateway-win-64bit.zip](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasis-webdav-gateway-20201203-win-64bit.zip)
- * **Windows 64bit installer:** [oasisddb-webdav-client-installer-win-64bit.exe](https://gist.github.com/ya-enot/b1789970863b203e282da416a056c5f7/raw/oasisddb-webdav-client-installer-20201204-win-64bit.exe) (**recommended**)
+ * **Linux 64bit:** [oasis-webdav-gateway-lin-64bit.tar.gz](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasis-webdav-gateway-20201203-lin-64bit.tar.gz)
+ * **MacOS 64bit:** [oasis-webdav-gateway-mac-64bit.tar.gz](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasis-webdav-gateway-20201203-mac-64bit.tar.gz)
+ * **Windows 64bit:** [oasis-webdav-gateway-win-64bit.zip](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasis-webdav-gateway-20201203-win-64bit.zip)
+ * **Windows 64bit installer:** [oasisddb-webdav-client-installer-win-64bit.exe](https://gist.github.com/ya-enot/b79a4adce4d30541047c823ad5551c69/raw/oasisddb-webdav-client-installer-20201204-win-64bit.exe) (**recommended**)
 ## Linux. Manual installation
 > Section is under construction
 ## MacOS. Manual installation
